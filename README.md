@@ -1,6 +1,10 @@
 # Domino Score Tracker Pro 🀄
 
 A sleek, modern, and highly optimized Flutter application designed to track scores for 2-team Domino games. Built with Material 3, rich animations, and a premium dark-themed aesthetic.
+
+
+
+
 <img width="311" height="685" alt="image" src="https://github.com/user-attachments/assets/98c5bf4a-ec6c-4ea4-9391-e00fcb354244" />
 
 
