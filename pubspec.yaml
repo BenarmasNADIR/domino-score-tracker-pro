@@ -1,0 +1,25 @@
+name: flutter_application_1
+description: "Domino Score Tracker - A sleek 2-team domino score tracking app."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # confetti provides beautiful confetti animations for the winning celebration
+  confetti: ^0.7.0
+  # google_fonts for premium typography
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
